@@ -1,4 +1,4 @@
-# Lab 7: Predicting Ticket Escalation
+# Lab 5: Predicting Ticket Escalation
 
 **Notebook:** `decision_tree_practice.ipynb` (random seed 42)
 
